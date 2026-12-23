@@ -1,0 +1,8 @@
+/build/
+/runs/
+/.local/
+__pycache__/
+*.py[cod]
+*.jar
+*.class
+*.log
